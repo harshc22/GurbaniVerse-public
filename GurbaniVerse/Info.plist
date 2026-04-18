@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Gurbani Verse saves share cards to your Photos library.</string>
+	<key>PrivacyPolicyURL</key>
+	<string>https://aboard-ketch-473.notion.site/Privacy-Policy-Gurbani-Verse-30aa2b08993780739291efabf92b864c</string>
+	<key>SupportURL</key>
+	<string>https://aboard-ketch-473.notion.site/Support-Gurbani-Verse-30aa2b08993780b68e20e41bd05846d1</string>
+</dict>
+</plist>

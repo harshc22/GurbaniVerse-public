@@ -1,0 +1,41 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode
+DerivedData/
+build/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# App packaging
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+
+# Signing and local config
+*.mobileprovision
+*.p12
+*.cer
+*.key
+*.pem
+*.p8
+*.xcconfig.local
+Config/Local.xcconfig
+Secrets/
+Private/
+
+# Private content
+*.private.json
+
+# Environment files
+.env
+.env.*
+
+# macOS
+.DS_Store

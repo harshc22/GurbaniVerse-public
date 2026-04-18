@@ -2,6 +2,8 @@
 
 GurbaniVerse is a SwiftUI iOS app with a WidgetKit extension that presents a daily verse in a calm, editorial-style reading experience. The app keeps the main screen focused on the verse itself while syncing language preferences, favorites, notifications, and widget state across the app and home screen.
 
+This repository is source-available for viewing only. No permission is granted to use, copy, modify, or distribute the code or assets without prior written permission.
+
 ## Highlights
 
 - Daily verse presentation with a consistent day rollover and background refresh flow
